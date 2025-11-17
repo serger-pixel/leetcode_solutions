@@ -4,15 +4,14 @@
 #include <iostream>
 #include "longest_substring_without_repeating_characters.h"
 #include "leetcode.h"
+#include "test-minimum-size-subarray-sum.h"
 
 
 
 int main()
 {
-    string test;
-    cin >> test;
-    Solution solution;
-    cout << solution.lengthOfLongestSubstring(test);
+    Test test = Test();
+    test.doTest();
 }
 
 

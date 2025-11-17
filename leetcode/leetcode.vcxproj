@@ -134,6 +134,7 @@
     <ClInclude Include="leetcode.h" />
     <ClInclude Include="longest_substring_without_repeating_characters.h" />
     <ClInclude Include="minimum-size-subarray-sum.h" />
+    <ClInclude Include="test-minimum-size-subarray-sum.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
