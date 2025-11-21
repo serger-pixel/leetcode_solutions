@@ -7,10 +7,10 @@ using namespace std;
 class Test {
 public:
 	void doTest() {
-		Solution main = Solution();
+		Solution solution = Solution();
 		{
-			vector<int> input = { 2, 3, 1, 2, 7, 3 };
-			assert(main.minSubArrayLen(7, input) == 1);
+			vector<int> input = { 10,2,3 };
+			assert(solution.minSubArrayLen(6, input) == 1);
 		}
 
 	}

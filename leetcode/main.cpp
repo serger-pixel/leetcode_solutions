@@ -1,17 +1,16 @@
 // leetcode.cpp : This file contains the 'main' function. Program execution begins and ends there.
 //
 
-#include <iostream>
-#include "longest_substring_without_repeating_characters.h"
-#include "leetcode.h"
-#include "test-minimum-size-subarray-sum.h"
+#include "longest-harmonious-subsequence.h"
+#include "iostream"
 
 
 
 int main()
 {
-    Test test = Test();
-    test.doTest();
+    Solution sol = Solution();
+    vector<int> test = vector<int>{ 1,0,1,1 };
+    cout << sol.findLHS(test);
 }
 
 

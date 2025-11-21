@@ -131,7 +131,8 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="add_two_numbers.h" />
-    <ClInclude Include="leetcode.h" />
+    <ClInclude Include="contains-duplicate-ii.h" />
+    <ClInclude Include="longest-harmonious-subsequence.h" />
     <ClInclude Include="longest_substring_without_repeating_characters.h" />
     <ClInclude Include="minimum-size-subarray-sum.h" />
     <ClInclude Include="test-minimum-size-subarray-sum.h" />

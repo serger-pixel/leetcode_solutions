@@ -26,14 +26,17 @@
     <ClInclude Include="longest_substring_without_repeating_characters.h">
       <Filter>tasks</Filter>
     </ClInclude>
-    <ClInclude Include="leetcode.h">
-      <Filter>tasks</Filter>
-    </ClInclude>
     <ClInclude Include="minimum-size-subarray-sum.h">
       <Filter>tasks</Filter>
     </ClInclude>
     <ClInclude Include="test-minimum-size-subarray-sum.h">
       <Filter>test</Filter>
+    </ClInclude>
+    <ClInclude Include="contains-duplicate-ii.h">
+      <Filter>tasks</Filter>
+    </ClInclude>
+    <ClInclude Include="longest-harmonious-subsequence.h">
+      <Filter>tasks</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
